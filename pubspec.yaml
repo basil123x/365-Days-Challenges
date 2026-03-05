@@ -1,0 +1,23 @@
+name: seven_days
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: ^3.8.1
+dependencies:
+  awesome_notifications: ^0.10.1
+  cupertino_icons: ^1.0.8
+  dio: ^5.9.0
+  flutter:
+    sdk: flutter
+  flutter_secure_storage: ^9.2.4
+  google_fonts: ^6.3.0
+  iconsax: ^0.0.8
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/img/
