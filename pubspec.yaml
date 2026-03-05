@@ -1,0 +1,25 @@
+name: memo
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: ^3.9.0
+dependencies:
+  awesome_notifications: ^0.10.1
+  cupertino_icons: ^1.0.8
+  dio: ^5.9.0
+  external_path: ^2.2.0
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.3.0
+  iconsax: ^0.0.8
+  image_picker: ^1.2.0
+  image_preview: ^1.3.18
+  just_audio: ^0.10.4
+  record: ^6.1.0
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
